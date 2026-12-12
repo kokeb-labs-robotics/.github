@@ -3,7 +3,9 @@ labels: [question]
 body:
   - type: markdown
     attributes:
-      value: Ask how to use an app, a model or an asset collection. A defect you can reproduce goes in an issue in that repository.
+      value: >-
+        Ask how to use an app, a model or an asset collection. A defect you can reproduce goes in an issue in that
+        repository.
   - type: input
     id: repo
     attributes:

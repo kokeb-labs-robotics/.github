@@ -33,6 +33,8 @@ and terms in a manifest, so you always know what a file is, where it came from a
 
 ## Contribute and report
 
-- [Contributing](CONTRIBUTING.md), [code of conduct](CODE_OF_CONDUCT.md), [governance](GOVERNANCE.md), [getting help](SUPPORT.md)
-- Security problems: [SECURITY.md](SECURITY.md), by email or a private advisory; robots move, so say so if unsafe motion is possible
+- [Contributing](https://github.com/kokeb-labs-robotics/.github/blob/main/CONTRIBUTING.md), [code of conduct](https://github.com/kokeb-labs-robotics/.github/blob/main/CODE_OF_CONDUCT.md),
+  [governance](https://github.com/kokeb-labs-robotics/.github/blob/main/GOVERNANCE.md), [getting help](https://github.com/kokeb-labs-robotics/.github/blob/main/SUPPORT.md)
+- Security problems: see [SECURITY.md](https://github.com/kokeb-labs-robotics/.github/blob/main/SECURITY.md).
+  Report by email or a private advisory; robots move, so say so if unsafe motion is possible
 - Part of [Kokeb Labs](https://github.com/kokeb-labs): the same CI, handbook and repository standard everywhere
