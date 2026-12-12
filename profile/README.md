@@ -15,6 +15,23 @@ the arm is against where it should be.
 > private while their licences and the terms of third-party models are settled. Nothing here has been verified on
 > real hardware unless a repository says so.
 
+## A look at it
+
+<p align="center">
+  <img src="reel/reel.webp" width="720"
+       alt="A looping tour of SimPrep in simulation: the built-in example robots, collision pieces for a six-axis arm,
+            automatic clearance between its links, and reach analysis around the tool.">
+</p>
+
+<p align="center">
+  <img src="reel/explainer.webp" width="300"
+       alt="An interactive explainer view of the six-axis example arm: seven links, six labelled revolute joints with
+            their angle stops.">
+</p>
+
+*Simulation; nothing here ran on hardware.* Real captures of the SimPrep studio and an sw2sim explainer, all of the
+six-axis example arm that sw2sim builds from plain boxes and cylinders, with no third-party robot model.
+
 ## Repositories
 
 | Repository | What it is |
