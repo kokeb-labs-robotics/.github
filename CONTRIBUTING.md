@@ -9,3 +9,8 @@ layout and commands.
 - CAD, meshes and videos go in Git LFS, listed in the manifest with their source and terms. Do not commit files you
   have no right to redistribute.
 - Commits use your GitHub noreply address and carry no tool or co-author lines.
+
+## Sign-off (DCO)
+
+Every commit carries a `Signed-off-by` line from its author (`git commit -s`). CI checks it. There is no contributor
+licence agreement.

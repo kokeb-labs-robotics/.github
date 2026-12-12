@@ -1,0 +1,9 @@
+title: "[Show] "
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you build or simulate?
+      description: The arm or robot, the app and version, and what it does. Videos and screenshots welcome.
+    validations:
+      required: true

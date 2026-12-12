@@ -1,0 +1,12 @@
+# Changelog
+
+All notable changes to this repository. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). This
+repository is not versioned or released; entries are dated.
+
+## Unreleased
+
+### Added
+
+- Organization profile, governance, trademark note, discussion forms, dependabot and agent rules.
+- CI with a `gate` job (Markdown, YAML, DCO), lint configuration, `.gitattributes`, CODEOWNERS.
+- `docs/adr/` with ADR-0001, organisation scope and the robotics audience (proposed).
