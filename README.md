@@ -15,7 +15,7 @@ Labs Robotics. Repositories in the organization inherit them.
 | `LICENSE` | MIT, for the contents of this repository |
 | `CHANGELOG.md` | Dated changes to this repository |
 
-Settings are applied from `kokeb-labs/.github` (`org/kokeb_org.py`). This repository is private for now.
+Settings are applied from `kokeb-labs/.github` (`org/kokeb_org.py`).
 
 ## Checks
 
