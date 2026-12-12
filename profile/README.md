@@ -1,10 +1,38 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kokeb-labs/.github/main/brand/mark/mark-dark.svg">
+  <img src="https://raw.githubusercontent.com/kokeb-labs/.github/main/brand/mark/mark.svg" alt="" width="96" height="96">
+</picture>
+
 # Kokeb Labs Robotics
 
-Tools to design, simulate and run robots: CAD to simulation, simulation preparation, robot assets and models, and
-one app that animates and controls many robot arms.
+Tools to design, simulate and run robots. Take a robot from CAD to a simulation that behaves, prepare it for training,
+and drive real arms and simulated ones from one app: sequences, smooth motion, camera views and live feedback of where
+the arm is against where it should be.
 
-- **Apps** (`app-*`): `app-arm-studio`, `app-sw2sim`, `app-sim-prep-studio`
-- **Robots** (`robot-*`): `robot-eskista`
-- **Assets**: `robot-assets`, the published models other repositories pin
+*Kokeb (ኮከብ) means "star" in Amharic.*
 
-Part of [Kokeb Labs](https://github.com/kokeb-labs). *Kokeb (ኮከብ) means "star" in Amharic.*
+> **Early days.** The organization and its first repositories were set up in December 2026. Most repositories are
+> private while their licences and the terms of third-party models are settled. Nothing here has been verified on
+> real hardware unless a repository says so.
+
+## Repositories
+
+| Repository | What it is |
+| --- | --- |
+| `app-arm-studio` | One app for many robot arms (Dobot Magician, ArmPi Mini and more): sequences, simulation, camera feedback, live control |
+| `app-sw2sim` | Export a SOLIDWORKS robot to simulation: a CAD add-in and a MuJoCo, URDF and USD pipeline |
+| `app-sim-prep-studio` | Make a robot simulation-ready: collision geometry, clearances, motors, reach and training |
+| `robot-eskista` | The ESKISTA humanoid robot family: CAD, models, electronics and bill of materials |
+| `robot-assets` | Published, versioned robot models (URDF, MJCF, USD, meshes) with a checksum for every file |
+
+## How it fits together
+
+`app-*` repositories are software; `robot-*` repositories are one robot's design, and the source of its models.
+`robot-assets` is generated from `robot-eskista` and pinned by the apps. Every large file is in Git LFS with its source
+and terms in a manifest, so you always know what a file is, where it came from and whether it may be shared.
+
+## Contribute and report
+
+- [Contributing](CONTRIBUTING.md), [code of conduct](CODE_OF_CONDUCT.md), [governance](GOVERNANCE.md), [getting help](SUPPORT.md)
+- Security problems: [SECURITY.md](SECURITY.md), by email or a private advisory; robots move, so say so if unsafe motion is possible
+- Part of [Kokeb Labs](https://github.com/kokeb-labs): the same CI, handbook and repository standard everywhere
