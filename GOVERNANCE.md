@@ -36,6 +36,6 @@ required" to "one approving review from a code owner"
 
 ## Contributions and licence
 
-Contributions are accepted under the repository's licence (not yet chosen; see
-[ADR-0001](docs/adr/0001-organisation-scope-and-audience.md)) with a Developer Certificate of Origin sign-off on
+Contributions are accepted under the repository's licence (MIT for this repository; see
+[ADR-0002](docs/adr/0002-licence-mit.md)) with a Developer Certificate of Origin sign-off on
 every commit; see [CONTRIBUTING.md](CONTRIBUTING.md#sign-off-dco). There is no contributor licence agreement.

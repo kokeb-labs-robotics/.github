@@ -40,6 +40,6 @@ Not made. An owner accepts, changes or rejects this note.
 ## Consequences
 
 - If accepted, the profile README and the registry entries stay as they are, and new repositories follow the prefixes.
-- Licences are not decided here. No repository in this organisation has a `LICENSE` file until an owner chooses one;
-  see the placeholder note in [README.md](../../README.md).
+- Licences are not decided here. Each repository's licence is recorded in its own `LICENSE` file; this repository's
+  is [ADR-0002](0002-licence-mit.md).
 - Public visibility is a separate owner decision per repository.

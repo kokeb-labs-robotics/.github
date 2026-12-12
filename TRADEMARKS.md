@@ -1,9 +1,9 @@
 # Trademarks
 
-The software and documentation in Kokeb Labs Robotics repositories are intended to be open source; the licence of each
-repository is recorded in its `LICENSE` file once the owner has chosen it, and hardware design files carry their own
-licence. A licence covers the code and the text, not the **Kokeb Labs** name or the logos. Those identify our
-projects, and we keep them distinct so people can tell what came from us.
+The software and documentation in this repository are MIT licensed; the licence of every other Kokeb Labs Robotics
+repository is recorded in its own `LICENSE` file, and hardware design files and third-party material carry their
+own terms, listed in that repository. A licence covers the code and the text, not the **Kokeb Labs** name or the
+logos. Those identify our projects, and we keep them distinct so people can tell what came from us.
 
 ## Allowed without asking
 
@@ -14,3 +14,11 @@ projects, and we keep them distinct so people can tell what came from us.
 ## Ask first
 
 - Using the name or logo for a product, company or service, or in a way that suggests we made or endorse it.
+
+## Forks
+
+A fork that is distributed as its own project must use its own name and logo. The code stays under its licence; only
+the name and logo need to change.
+
+Requests: open a discussion at <https://github.com/orgs/kokeb-labs-robotics/discussions> or contact an organization
+owner.
