@@ -11,7 +11,8 @@ Labs Robotics. Repositories in the organization inherit them.
 | `.github/CODEOWNERS`, `.github/dependabot.yml` | Default reviewers and dependency updates |
 | `.github/workflows/ci.yml` | CI: Markdown, YAML and sign-off checks, ending in the `gate` job |
 | `AGENTS.md`, `CLAUDE.md` | Rules for people and agents working here |
-| `docs/adr/` | Decisions for this organization; ADR-0001 (scope and audience) is proposed |
+| `docs/adr/` | Decisions for this organization; ADR-0001 (scope and audience) is proposed, ADR-0002 (licence) is accepted |
+| `LICENSE` | MIT, for the contents of this repository |
 | `CHANGELOG.md` | Dated changes to this repository |
 
 Settings are applied from `kokeb-labs/.github` (`org/kokeb_org.py`). This repository is private for now.
@@ -25,5 +26,6 @@ yamllint -c .yamllint.yml .github .yamllint.yml
 
 ## Licence
 
-Placeholder: no `LICENSE` file yet. The owner has not chosen a licence for this organization's repositories, so none
-is granted. See [TRADEMARKS.md](TRADEMARKS.md) and [ADR-0001](docs/adr/0001-organisation-scope-and-audience.md).
+[MIT](LICENSE) for the contents of this repository. The Kokeb Labs name and logo are not covered by it; see
+[TRADEMARKS.md](TRADEMARKS.md) and [ADR-0002](docs/adr/0002-licence-mit.md). Each other repository in the
+organization records its own licence in its `LICENSE` file.

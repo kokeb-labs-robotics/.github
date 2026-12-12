@@ -10,3 +10,9 @@ repository is not versioned or released; entries are dated.
 - Organization profile, governance, trademark note, discussion forms, dependabot and agent rules.
 - CI with a `gate` job (Markdown, YAML, DCO), lint configuration, `.gitattributes`, CODEOWNERS.
 - `docs/adr/` with ADR-0001, organisation scope and the robotics audience (proposed).
+- `LICENSE` (MIT, "The Kokeb Labs Authors") and ADR-0002 recording the choice.
+
+### Changed
+
+- README, `TRADEMARKS.md` and `GOVERNANCE.md` state the licence instead of a placeholder; `TRADEMARKS.md` gains a
+  forks section.
