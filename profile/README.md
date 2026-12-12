@@ -20,6 +20,7 @@ the arm is against where it should be.
 | Repository | What it is |
 | --- | --- |
 | `app-arm-studio` | One app for many robot arms (Dobot Magician, ArmPi Mini and more): sequences, simulation, camera feedback, live control |
+| `app-eskista-studio` | A desktop app for robot models, motion capture, replay and live control (prototype) |
 | `app-sw2sim` | Export a SOLIDWORKS robot to simulation: a CAD add-in and a MuJoCo, URDF and USD pipeline |
 | `app-sim-prep-studio` | Make a robot simulation-ready: collision geometry, clearances, motors, reach and training |
 | `robot-eskista` | The ESKISTA humanoid robot family: CAD, models, electronics and bill of materials |

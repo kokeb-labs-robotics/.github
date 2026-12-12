@@ -14,5 +14,6 @@ repository is not versioned or released; entries are dated.
 
 ### Changed
 
+- Profile: `app-eskista-studio` added to the repository table (2026-12-12).
 - README, `TRADEMARKS.md` and `GOVERNANCE.md` state the licence instead of a placeholder; `TRADEMARKS.md` gains a
   forks section.
