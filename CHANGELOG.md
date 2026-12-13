@@ -7,6 +7,8 @@ repository is not versioned or released; entries are dated.
 
 ### Added
 
+- ADR-0003 and a static architecture figure formalizing Robot Studio, SimPrep, Robot Interchange, SimPrep Core and
+  independent source-integration boundaries.
 - Organization profile, governance, trademark note, discussion forms, dependabot and agent rules.
 - CI with a `gate` job (Markdown, YAML, DCO), lint configuration, `.gitattributes`, CODEOWNERS.
 - `docs/adr/` with ADR-0001, organisation scope and the robotics audience (proposed).

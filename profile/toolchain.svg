@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" viewBox="0 0 960 500">
+  <title id="title">Kokeb robotics toolchain architecture</title>
+  <desc id="desc">Five independent source integrations produce Robot Interchange packages. SimPrep Core validates and exports them. SimPrep refines packages and Robot Studio owns motion, learning and operation.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071426"/><stop offset="1" stop-color="#102a43"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-opacity=".24"/></filter>
+    <style>
+      .h{font:700 24px system-ui,sans-serif;fill:#f7fbff}.t{font:600 15px system-ui,sans-serif;fill:#f7fbff}.s{font:13px system-ui,sans-serif;fill:#b9d2e8}.box{stroke:#5fb9ff;stroke-width:1.5;rx:14;filter:url(#shadow)}.arrow{stroke:#73d2a6;stroke-width:3;fill:none;marker-end:url(#a)}
+    </style>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0l8 4-8 4z" fill="#73d2a6"/></marker>
+  </defs>
+  <rect width="960" height="500" rx="24" fill="url(#bg)"/>
+  <text x="48" y="52" class="h">One interchange. Independent sources. Two focused products.</text>
+  <g class="t" text-anchor="middle">
+    <rect class="box" x="45" y="92" width="150" height="58" fill="#173b5c"/><text x="120" y="126">SOLIDWORKS</text>
+    <rect class="box" x="225" y="92" width="150" height="58" fill="#173b5c"/><text x="300" y="126">Onshape</text>
+    <rect class="box" x="405" y="92" width="150" height="58" fill="#173b5c"/><text x="480" y="126">Fusion</text>
+    <rect class="box" x="585" y="92" width="150" height="58" fill="#173b5c"/><text x="660" y="126">Blender</text>
+    <rect class="box" x="765" y="92" width="150" height="58" fill="#173b5c"/><text x="840" y="126">FreeCAD</text>
+  </g>
+  <path class="arrow" d="M120 150v52h360v32"/><path class="arrow" d="M300 150v36h180v48"/><path class="arrow" d="M480 150v84"/><path class="arrow" d="M660 150v36H480v48"/><path class="arrow" d="M840 150v52H480v32"/>
+  <rect class="box" x="300" y="234" width="360" height="78" fill="#124e4a"/>
+  <text x="480" y="266" class="t" text-anchor="middle">Kokeb Robot Interchange</text>
+  <text x="480" y="289" class="s" text-anchor="middle">versioned package · provenance · losses · conformance</text>
+  <path class="arrow" d="M480 312v48"/>
+  <rect class="box" x="300" y="360" width="360" height="78" fill="#4a3473"/>
+  <text x="480" y="391" class="t" text-anchor="middle">SimPrep Core</text>
+  <text x="480" y="414" class="s" text-anchor="middle">prepare · validate · URDF · MJCF · SDF · USD</text>
+  <path class="arrow" d="M300 399H220"/><path class="arrow" d="M660 399h80"/>
+  <rect class="box" x="40" y="350" width="180" height="98" fill="#8a4f22"/>
+  <text x="130" y="386" class="t" text-anchor="middle">Kokeb SimPrep</text>
+  <text x="130" y="410" class="s" text-anchor="middle">deeper refinement</text><text x="130" y="430" class="s" text-anchor="middle">verification previews</text>
+  <rect class="box" x="740" y="340" width="180" height="118" fill="#7a284d"/>
+  <text x="830" y="376" class="t" text-anchor="middle">Kokeb Robot Studio</text>
+  <text x="830" y="400" class="s" text-anchor="middle">motion · datasets · RL</text><text x="830" y="420" class="s" text-anchor="middle">ROS · telemetry</text><text x="830" y="440" class="s" text-anchor="middle">permissioned operation</text>
+</svg>
