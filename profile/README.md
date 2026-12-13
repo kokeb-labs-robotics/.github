@@ -1,58 +1,66 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kokeb-labs/.github/main/brand/mark/mark-dark.svg">
-  <img src="https://raw.githubusercontent.com/kokeb-labs/.github/main/brand/mark/mark.svg" alt="" width="96" height="96">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kokeb-labs/.github/main/brand/profile/banner-kokeb-labs-robotics.dark.svg">
+  <img src="https://raw.githubusercontent.com/kokeb-labs/.github/main/brand/profile/banner-kokeb-labs-robotics.svg"
+    width="100%" alt="Kokeb Labs Robotics: tools to design, simulate and run robots.">
 </picture>
 
-# Kokeb Labs Robotics
+<p align="center">
+  <a href="https://github.com/kokeb-labs">Kokeb Labs</a> ·
+  <a href="https://github.com/kokeb-labs-platform">Platform</a> ·
+  <a href="https://github.com/kokeb-labs-drivers">Drivers</a> ·
+  <a href="https://github.com/kokeb-labs-boards">Boards</a> ·
+  <a href="https://github.com/kokeb-labs-hil">HIL</a> ·
+  <b>Robotics</b>
+</p>
 
-Tools to design, simulate and run robots. Take a robot from CAD to a simulation that behaves, prepare it for training,
-and drive real arms and simulated ones from one app: sequences, smooth motion, camera views and live feedback of where
-the arm is against where it should be.
+## Hello from Robotics
 
-*Kokeb (ኮከብ) means "star" in Amharic.*
-
-> **Early days.** The organization and its first repositories were set up in December 2026. Most repositories are
-> private while their licences and the terms of third-party models are settled. Nothing here has been verified on
-> real hardware unless a repository says so.
-
-## A look at it
+Tools to design, simulate and run robots. Take a robot from CAD to a simulation that behaves, get it ready for
+training, and drive real arms and simulated ones from one app.
 
 <p align="center">
   <img src="reel/reel.webp" width="720"
-       alt="A looping tour of SimPrep in simulation: the built-in example robots, collision pieces for a six-axis arm,
-            automatic clearance between its links, and reach analysis around the tool.">
+       alt="A looping tour of a robot arm in simulation: example robots, collision pieces for a six-axis arm,
+            clearance between its links, and reach around the tool.">
 </p>
 
-<p align="center">
-  <img src="reel/explainer.webp" width="300"
-       alt="An interactive explainer view of the six-axis example arm: seven links, six labelled revolute joints with
-            their angle stops.">
-</p>
+<p align="center"><sub>Simulation only: nothing in this clip ran on hardware.</sub></p>
 
-*Simulation; nothing here ran on hardware.* Real captures of the SimPrep studio and an sw2sim explainer, all of the
-six-axis example arm that sw2sim builds from plain boxes and cylinders, with no third-party robot model.
-
-## Repositories
-
-| Repository | What it is |
+| | |
 | --- | --- |
-| `app-arm-studio` | One app for many robot arms (Dobot Magician, ArmPi Mini and more): sequences, simulation, camera feedback, live control |
-| `app-eskista-studio` | A desktop app for robot models, motion capture, replay and live control (prototype) |
-| `app-sw2sim` | Export a SOLIDWORKS robot to simulation: a CAD add-in and a MuJoCo, URDF and USD pipeline |
-| `app-sim-prep-studio` | Make a robot simulation-ready: collision geometry, clearances, motors, reach and training |
-| `robot-eskista` | The ESKISTA humanoid robot family: CAD, models, electronics and bill of materials |
-| `robot-assets` | Published, versioned robot models (URDF, MJCF, USD, meshes) with a checksum for every file |
+| **Studios** | Desktop apps to prepare robots for simulation and drive them, real or simulated |
+| **CAD to simulation** | Turn a robot designed in CAD into a model a simulator can run |
+| **Eskista** | Our humanoid robot family, in design |
+| **Robot assets** | Versioned robot models that the apps share |
 
-## How it fits together
+> **Early days.** The repositories are private while their licences and the terms of third-party models are settled;
+> members of the organization can open them. Nothing here has been verified on real hardware unless a repository
+> says so.
 
-`app-*` repositories are software; `robot-*` repositories are one robot's design, and the source of its models.
-`robot-assets` is generated from `robot-eskista` and pinned by the apps. Every large file is in Git LFS with its source
-and terms in a manifest, so you always know what a file is, where it came from and whether it may be shared.
+## The ecosystem
 
-## Contribute and report
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kokeb-labs/.github/main/brand/profile/map-kokeb-labs-robotics.dark.svg">
+  <img src="https://raw.githubusercontent.com/kokeb-labs/.github/main/brand/profile/map-kokeb-labs-robotics.svg"
+    width="100%"
+    alt="Map of the Kokeb Labs ecosystem: Kokeb Labs at the centre with its standards and shared tools,
+    surrounded by Platform, Drivers, Boards, HIL and Robotics. You are here: Robotics.">
+</picture>
 
-- [Contributing](https://github.com/kokeb-labs-robotics/.github/blob/main/CONTRIBUTING.md), [code of conduct](https://github.com/kokeb-labs-robotics/.github/blob/main/CODE_OF_CONDUCT.md),
-  [governance](https://github.com/kokeb-labs-robotics/.github/blob/main/GOVERNANCE.md), [getting help](https://github.com/kokeb-labs-robotics/.github/blob/main/SUPPORT.md)
-- Security problems: see [SECURITY.md](https://github.com/kokeb-labs-robotics/.github/blob/main/SECURITY.md).
-  Report by email or a private advisory; robots move, so say so if unsafe motion is possible
-- Part of [Kokeb Labs](https://github.com/kokeb-labs): the same CI, handbook and repository standard everywhere
+## Travel the ecosystem
+
+| Organization | Come here to |
+| --- | --- |
+| [**Kokeb Labs**](https://github.com/kokeb-labs) | Meet us, read how we build, and start a project from our templates and tools |
+| [**Platform**](https://github.com/kokeb-labs-platform) | See the software our devices run on and the cloud that looks after them |
+| [**Drivers**](https://github.com/kokeb-labs-drivers) | Talk to a chip: open C++ drivers written to run on any microcontroller |
+| [**Boards**](https://github.com/kokeb-labs-boards) | Build on open hardware: development boards you can study, use and adapt |
+| [**HIL**](https://github.com/kokeb-labs-hil) | See how we test on real hardware, with benches people and agents share safely |
+| [**Robotics**](https://github.com/kokeb-labs-robotics) · *you are here* | Meet our tools to design, simulate and drive robots |
+
+To help, read the [contributing guide](https://github.com/kokeb-labs-robotics/.github/blob/main/CONTRIBUTING.md).
+
+---
+
+<sub>Kokeb (ኮከብ) means "star" in Amharic. Report security problems privately, as the
+[security policy](https://github.com/kokeb-labs-robotics/.github/blob/main/SECURITY.md) says, never in a public issue.</sub>
