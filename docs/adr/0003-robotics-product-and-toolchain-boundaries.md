@@ -68,4 +68,3 @@ release lifecycle. Direct target export must remain usable without a graphical a
 - Cross-repository changes merge bottom-up and temporarily require compatibility shims.
 - Host credentials, proprietary applications and physical robots remain explicit validation boundaries.
 - A rename is not complete until tags, releases, installers, docs, consumers and redirects pass a recorded parity check.
-
