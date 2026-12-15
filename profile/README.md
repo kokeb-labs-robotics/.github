@@ -37,6 +37,17 @@ training, and drive real arms and simulated ones from one app.
 > members of the organization can open them. Nothing here has been verified on real hardware unless a repository
 > says so.
 
+## The robotics toolchain
+
+<img src="toolchain.svg" width="100%"
+  alt="Independent CAD and DCC integrations produce Kokeb Robot Interchange packages. SimPrep Core validates and
+  exports them; Kokeb SimPrep refines packages and Kokeb Robot Studio owns motion, learning and operation.">
+
+The source integrations have independent releases. They share the versioned
+[Kokeb Robot Interchange](https://github.com/kokeb-labs-robotics/robot-interchange) contract and the headless
+[SimPrep Core](https://github.com/kokeb-labs-robotics/simprep-core). Mock and conformance results never stand in for
+validation inside a CAD host, simulator or physical robot.
+
 ## The ecosystem
 
 <picture>
