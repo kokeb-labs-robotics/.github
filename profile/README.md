@@ -20,8 +20,8 @@ training, and drive real arms and simulated ones from one app.
 
 <p align="center">
   <img src="reel/reel.webp" width="720"
-       alt="A looping tour of a robot arm in simulation: example robots, collision pieces for a six-axis arm,
-            clearance between its links, and reach around the tool.">
+       alt="A looping tour of a six-axis example arm in simulation: collision pieces, clearance volumes, motor
+            settings, the space the arm can reach, and export of a simulation package">
 </p>
 
 <p align="center"><sub>Simulation only: nothing in this clip ran on hardware.</sub></p>
